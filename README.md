@@ -1,5 +1,5 @@
 # FairDT
-This repository contains a PyTorch implementation of paper "Fair Graph Representation Learning for Sensitive Subgroups".
+This repository contains a PyTorch implementation of paper "Fairness-Aware Graph Representation Learning for Intersectional Sensitive Subgroups".
 
 # Datasets
 We provide the six datasets we used in the folder 'datasets'. The original dataset is in the "raw" folder in each dataset folder.
